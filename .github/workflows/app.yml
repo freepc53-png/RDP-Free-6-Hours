@@ -17,7 +17,7 @@ jobs:
     - name: Connect Ngrok.
       run: .\ngrok\ngrok.exe authtoken $Env:3DhrJnBhPRbzouIWSYE1He4viUn_86KeHFiCSxuwmzyKpWEN
       env:
-        NGROK_AUTH_TOKEN: ${{ secrets3DhrJnBhPRbzouIWSYE1He4viUn_86KeHFiCSxuwmzyKpWEN}}
+        NGROK_AUTH_TOKEN: 3DhrJnBhPRbzouIWSYE1He4viUn_86KeHFiCSxuwmzyKpWEN
     - name: Windows10 RDP.
       run: |
         Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0
